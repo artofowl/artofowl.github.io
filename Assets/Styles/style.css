@@ -1,18 +1,51 @@
+/* ---------------- */
+/* style            */
+/* 1. Color Pallete */
+/* 2. Style         */
+/* 3. Navbar        */
+/* 4. Mobile Adj    */
+/* ---------------- */
+
+
+
+/* ---------------- */
+/* 1. Color Pallete */
+/* ---------------- */
+:root {
+    --dark: #2f4858;
+    --accent1: #d17a22;
+    --accent2: #881600;
+    --light: #e8f7ee;
+    --black: #000000;
+}
+
+
+/* ---------------- */
+/* 2. Style         */
+/* ---------------- */
 body {
-    /* for general page */
     background-color: var(--light);
+    font-family: "Amarante";
+    padding-top: 48px;
+    margin: 0;
+    font-size: 20px;
 
     /* background art */
     background-image: url("/Assets/Images/background.webp");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    /* --- */
+}
 
-    font-family: "nuovavolte", sans-serif;
-    padding-top: 48px;
-    margin: 0;
-    font-size: 20px;
+h1 {
+    font-family: "Amarante";
+    font-size: 50px;
+    color: var(--dark);
+    padding-top: 20px;
+}
+
+p {
+    font-family: "nuovavolte";
 }
 
 .content {
@@ -42,32 +75,11 @@ body {
     /* images */
     display: block;
     margin: 0 auto;
-    border: 2px solid var(--dark);
+    border: 2px solid var(--black);
     border-radius: 8px;
     max-width: 50vw;
     max-height: 70vh;
     object-fit: contain;
-}
-
-pre {
-    /* for code blocks */
-    border: 2px solid #00ff41;
-    padding: 20px;
-    background-color: #0d0d0d;
-    overflow-x: auto; /* prevents long lines from breaking layout */
-    box-shadow: 0 0 8px rgba(0, 255, 65, 0.3);
-}
-
-pre code {
-    /* for text in code blocks */
-    font-family: "Courier New", monospace;
-    color: #00ff41;
-}
-
-code {
-    /* inline code in normal text */
-    font-family: "Courier New", monospace;
-    color: var(--dark); /* keep your original color here */
 }
 
 hr {
@@ -109,7 +121,46 @@ main img {
     cursor: zoom-in;
 }
 
-/* ------------- Mobile Adjustments -----------*/
+/* tables */
+table {
+    border-bottom: 1px solid var(--accent1);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+/* ---------------- */
+/* 3. Navbar        */
+/* ---------------- */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: var(--dark);
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+
+nav ul li a {
+    display: block;
+    color: var(--light);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: var(--accent1);
+}
+
+
+/* ---------------- */
+/* 4. Mobile Adj    */
+/* ---------------- */
 
 @media screen and (max-width: 600px) {
     .content {
@@ -131,5 +182,11 @@ main img {
     }
     nav ul li {
         float: none;
+        padding: 6px 8px;
+        font-size: 20px;
+    }
+    td {
+        display: block;
+        width: 100;
     }
 }

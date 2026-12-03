@@ -1,0 +1,49 @@
+
+/* --------------- Fonts ----------------*/
+
+@font-face {
+    /* Nuovavolte Bold */
+    font-family: "nuovavolte";
+    src: url("/Assets/Fonts/nuovavolte-bold-trial.ttf") format("truetype");
+    font-weight: 700;
+}
+
+@font-face {
+    /* Nuovavolte Light */
+    font-family: "nuovavolte";
+    src: url("/Assets/Fonts/nuovavolte-light-trial.ttf") format("truetype");
+    font-weight: 300;
+}
+
+@font-face {
+    /* Nuovavolte medium */
+    font-family: "nuovavolte";
+    src: url("/Assets/Fonts/nuovavolte-medium-trial.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    /* Nuovavolte regular */
+    font-family: "nuovavolte";
+    src: url("/Assets/Fonts/nuovavolte-regular-trial.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    /* Nuovavolte Semibold */
+    font-family: "nuovavolte";
+    src: url("/Assets/Fonts/nuovavolte-medium-trial.ttf") format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Amarante";
+    src: url("/Assets/Fonts/Amarante-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "LibreCaslon";
+    src: url("/Assets/Fonts/LibreCaslonDisplay-Regular.ttf") format("truetype");
+    font-weight: 400;
+}

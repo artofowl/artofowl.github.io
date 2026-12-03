@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact Page</title>
+        <link rel="stylesheet" href="/Assets/Styles/fonts.css" />
+        <link rel="stylesheet" href="/Assets/Styles/style.css" />
+        <style>
+        .social-links{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .social-links a{
+            padding: 0.65rem 1.4rem;
+            color: var(--accent2);
+            font-family: "Amarante";
+            font-weight: 600;
+            text-decoration: none;
+            border: 2px solid var(--accent2);
+            border-radius: 8px;
+            transition: background 0.15s, color 0.15s;
+        }
+        .social-links a:hover{
+            background: var(--accent1);
+            color: var(--accent2);
+        }
+        </style>
+    </head>
+    <body>
+        <div id="header"></div>
+
+        <div class="content">
+            <h1>Contact Page</h1>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/art.of.owl/" target"_blank" rel="noopener">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=100082181785112" target"_blank" rel="noopener">Facebook</a>
+                <a href="https://cara.app/artofowl" target"_blank" rel="noopener">Cara</a>
+                <a href="mailto:devynwood@artofowl.com">devynwood@artofowlcom</a>
+            </div>
+
+            <p style="text-align:center">Email for inquiries.</p>
+
+        </div>
+
+        <script src="/Assets/Scripts/lightbox.js"></script>
+        <script>
+        fetch("/header.html")
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById("header").innerHTML = html;
+          })
+        </script>
+    </body>
+</html>

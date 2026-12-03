@@ -4,20 +4,32 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Art of Owl</title>
-        <link rel="stylesheet" href="/Assets/Styles/global.css" />
+        <link rel="stylesheet" href="/Assets/Styles/fonts.css" />
         <link rel="stylesheet" href="/Assets/Styles/style.css" />
-        <link rel="stylesheet" href="/Assets/Styles/NavbarStyle.css" />
     </head>
     <body>
-        <div class="layout">
-            <div id="header"></div>
-            <div class="content">
-                <div id="HomePage"></div>
-            </div>
+        <div id="header"></div>
+
+        <div class="content">
+            <h1 style="text-align: center">Art of Owl</h1>
+            <h3 style="text-align: center">Art by Devyn Wood</h3>
+            <img src="/Assets/Images/painting/somnolent.webp" alt="Somnolent">
+
+            <p>
+                Devyn Wood is a multi-media artist based in Northern Colorado.<br>
+                Devyn is best known fo her dynamic scratch art and monochromatic oil paintings.  Her delicate, yet expressive, work incorporates striking movement, color, and pattern that invites the viewer into her word.  As a young artist, Devyn moved frequently and experimented with mediums that became available to her due to her locale.  Although she uses a variety of mediums, her dynamic use of color has always been a prominent feature in her art.  Today, she still considers herself a multi-media artist and finds herself switching mediums to best encompass her vision.
+            </p>
+
+            <hr>
         </div>
 
-        <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-        <script src="/Assets/Scripts/loadcontent.js"></script>
         <script src="/Assets/Scripts/lightbox.js"></script>
+        <script>
+        fetch("/header.html")
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById("header").innerHTML = html;
+          })
+        </script>
     </body>
 </html>

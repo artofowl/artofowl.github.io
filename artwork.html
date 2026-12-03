@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>artwork</title>
+        <link rel="stylesheet" href="/Assets/Styles/fonts.css" />
+        <link rel="stylesheet" href="/Assets/Styles/style.css" />
+    </head>
+    <body>
+        <div id="header"></div>
+
+        <div class="content">
+            <h1>Art Work</h1>
+            <table width="100%" align="center">
+                <tr>
+                    <td width="33%" valign="top">
+                        <h2 style="text-align:center">Oil Paintings</h2>
+                        <a href="/artwork/oilpainting.html">
+                            <img src="/Assets/Images/paintbanner.jpg">
+                        </a>
+                    </td>
+                    <td width="33%" valign="top">
+                        <h2 style="text-align:center">Scratchboards</h2>
+                        <a href="/artwork/scratchboard.html">
+                            <img src="/Assets/Images/scratchbanner.jpg">
+                        </a>
+                    </td>
+                    <td width="33%" valign="top">
+                        <h2 style="text-align:center">Photography</h2>
+                        <a href="/artwork/photography.html">
+                            <img src="/Assets/Images/photobanner.jpg">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <script src="/Assets/Scripts/lightbox.js"></script>
+        <script>
+        fetch("/header.html")
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById("header").innerHTML = html;
+          })
+        </script>
+    </body>
+</html>

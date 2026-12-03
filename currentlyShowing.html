@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Currently Showing</title>
+        <link rel="stylesheet" href="/Assets/Styles/fonts.css" />
+        <link rel="stylesheet" href="/Assets/Styles/style.css" />
+    </head>
+    <body>
+        <div id="header"></div>
+
+        <div class="content">
+            <h1>Currently Showing</h1>
+            <hr>
+            <h2>BlackBox Gallery</h2>
+            <p>The following pieces can be found at the BlackBox Gallery in the Armory</p>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/available/1.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Carthexis</h3>
+                        <p>5"x7" Scratchboard & Ink</p>
+                    </td>
+                </tr>
+            </table>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/available/3.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>I Who've Known Men</h3>
+                        <p>6"x6" Scratchboard & Ink</p>
+                    </td>
+                </tr>
+            </table>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/available/4.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>I'm Just Kinda Tired</h3>
+                        <p>5"x7" Scratchboard & Ink</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+        <script src="/Assets/Scripts/lightbox.js"></script>
+        <script>
+        fetch("/header.html")
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById("header").innerHTML = html;
+          })
+        </script>
+    </body>
+</html>

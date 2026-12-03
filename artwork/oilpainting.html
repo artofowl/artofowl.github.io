@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>oilpainting</title>
+        <link rel="stylesheet" href="/Assets/Styles/fonts.css" />
+        <link rel="stylesheet" href="/Assets/Styles/style.css" />
+    </head>
+    <body>
+        <div id="header"></div>
+
+        <div class="content">
+            <h1>Oil Paintings</h1>
+            <hr>
+            <h2>Cloud Series</h2>
+            <h4>2023-...</h4>
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/Concussion.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Concussion</h3>
+                        <p>18"x18" Oil on Canvas</p>
+                    </td>
+                </tr>
+            </table>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/GreyStudy.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Gray Study / Grief</h3>
+                        <p>11"x14"" Oil on Canvas</p>
+                    </td>
+                </tr>
+            </table>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/StormRollingOn.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Storm Rolling On</h3>
+                        <p>Oil on Table Cloth</p>
+                    </td>
+                </tr>
+            </table>
+
+            <hr>
+
+            <h2>Room Series</h2>
+            <h4>2021-2023</h4>
+            <p>This is a set of four paintings, each displaying a room of significance for me.  Each room is an abstracted interpretation of a real space.  The monochromatic color palette and individual objects (or lack of them) are intended to place the viewer within their own "rooms"</p>
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/Room.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Couch</h3>
+                        <p>Oil on Canvas</p>
+                    </td>
+                </tr>
+            </table>
+
+            <hr>
+
+            <h2>Abstracted Peonies</h2>
+            <h4>2020-2022</h4>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/PeonyWave.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Poeny Wave</h3>
+                        <p>Oil on Canvas</p>
+                    </td>
+                </tr>
+            </table>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/OneLastLayer.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>One Last Layer</h3>
+                        <p>Oil on Canvas</p>
+                    </td>
+                </tr>
+            </table>
+
+            <hr>
+
+            <h2>Animal Impressions</h2>
+            <h4>2024-2025</h4>
+
+            <table width="80%" align="center">
+                <tr>
+                    <td width="50%" valign="top">
+                        <img src="/Assets/Images/painting/somnolent.webp">
+                    </td>
+                    <td width="50%" valign="top">
+                        <h3>Somnolent</h3>
+                        <p>Oil on Canvas</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+        <script src="/Assets/Scripts/lightbox.js"></script>
+        <script>
+        fetch("/header.html")
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById("header").innerHTML = html;
+          })
+        </script>
+    </body>
+</html>
